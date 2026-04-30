@@ -5,6 +5,7 @@
 #include <cmath>
 #include <algorithm>
 
+
 struct TrainScenario {
     std::string name;
     double speedMph;
@@ -26,7 +27,6 @@ double mphToMetersPerSecond(double mph) {
     return mph * 0.44704;
 }
 
-// Positive grade = uphill, negative grade = downhill
 double calculateGradeForce(double massKg, double gradePercent) {
     const double gravity = 9.81;
     double gradeDecimal = gradePercent / 100.0;
