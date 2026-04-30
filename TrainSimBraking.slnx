@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="TrainSimBraking/TrainSimBraking.vcxproj" Id="6fcb50cf-d9d8-488d-871a-c203195f6eaf" />
+</Solution>
